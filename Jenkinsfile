@@ -2,11 +2,10 @@ pipeline {
     agent any
 
     stages {
-
         stage('Build') {
             steps {
                 echo 'Building the project'
-                bat 'echo Build Successful'
+                sh 'echo Build Successful'
             }
         }
 
